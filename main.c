@@ -6,12 +6,12 @@ int main(void)
     int i;
     int sum = 0;
     scanf("%d", &n);
-    if (n <= 0)
+    if (n < 0)
     {
         printf("NG");
         return 0;
     }
-    for (i = 1; i < n; i++)
+    for (i = 1; i <= n; i++)
     {
         sum += i;
     }
