@@ -4,7 +4,7 @@ int main(void)
 {
     int n;
     int i;
-    int sum = 0;
+    unsigned long sum = 0;
     scanf("%d", &n);
     if (n < 0)
     {
@@ -15,6 +15,6 @@ int main(void)
     {
         sum += i;
     }
-    printf("%d", sum);
+    printf("%ld", sum);
     return 0;
 }
